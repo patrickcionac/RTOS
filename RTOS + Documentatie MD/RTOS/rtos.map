@@ -1,0 +1,512 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                              app/main.o (__aeabi_uldivmod)
+C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+                              C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
+                              C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 hal/startup.o
+ .data          0x00000000        0x0 hal/startup.o
+ .bss           0x00000000        0x0 hal/startup.o
+ .text          0x00000000        0x0 hal/cpu_port.o
+ .data          0x00000000        0x0 hal/cpu_port.o
+ .bss           0x00000000        0x0 hal/cpu_port.o
+ .text          0x00000000        0x0 hal/drivers.o
+ .data          0x00000000        0x0 hal/drivers.o
+ .bss           0x00000000        0x0 hal/drivers.o
+ .text.led_green_on
+                0x00000000       0x1c hal/drivers.o
+ .text.led_green_off
+                0x00000000       0x1c hal/drivers.o
+ .text.led_orange_on
+                0x00000000       0x1c hal/drivers.o
+ .text.led_orange_off
+                0x00000000       0x1c hal/drivers.o
+ .text.led_red_on
+                0x00000000       0x1c hal/drivers.o
+ .text.led_red_off
+                0x00000000       0x1c hal/drivers.o
+ .text.led_red_toggle
+                0x00000000       0x1c hal/drivers.o
+ .text.led_blue_on
+                0x00000000       0x1c hal/drivers.o
+ .text.led_blue_off
+                0x00000000       0x1c hal/drivers.o
+ .text.led_blue_toggle
+                0x00000000       0x1c hal/drivers.o
+ .text          0x00000000        0x0 hal/drivers_uart.o
+ .data          0x00000000        0x0 hal/drivers_uart.o
+ .bss           0x00000000        0x0 hal/drivers_uart.o
+ .text          0x00000000        0x0 hal/semihosting.o
+ .data          0x00000000        0x0 hal/semihosting.o
+ .bss           0x00000000        0x0 hal/semihosting.o
+ .text          0x00000000        0x0 kernel/scheduler.o
+ .data          0x00000000        0x0 kernel/scheduler.o
+ .bss           0x00000000        0x0 kernel/scheduler.o
+ .text          0x00000000        0x0 kernel/tasks.o
+ .data          0x00000000        0x0 kernel/tasks.o
+ .bss           0x00000000        0x0 kernel/tasks.o
+ .text          0x00000000        0x0 kernel/time.o
+ .data          0x00000000        0x0 kernel/time.o
+ .bss           0x00000000        0x0 kernel/time.o
+ .text.rtos_timer_start
+                0x00000000       0x60 kernel/time.o
+ .text          0x00000000        0x0 kernel/sync.o
+ .data          0x00000000        0x0 kernel/sync.o
+ .bss           0x00000000        0x0 kernel/sync.o
+ .text.rtos_queue_send
+                0x00000000       0x66 kernel/sync.o
+ .text          0x00000000        0x0 app/main.o
+ .data          0x00000000        0x0 app/main.o
+ .bss           0x00000000        0x0 app/main.o
+ .text.task_priority_inversion_demo
+                0x00000000       0x38 app/main.o
+ .data          0x00000000        0x0 hal/context_switch.o
+ .bss           0x00000000        0x0 hal/context_switch.o
+ .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .text          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.extab.text.__udivmoddi4
+                0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00100000         xr
+RAM              0x20000000         0x00020000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD hal/startup.o
+LOAD hal/cpu_port.o
+LOAD hal/drivers.o
+LOAD hal/drivers_uart.o
+LOAD hal/semihosting.o
+LOAD kernel/scheduler.o
+LOAD kernel/tasks.o
+LOAD kernel/time.o
+LOAD kernel/sync.o
+LOAD app/main.o
+LOAD hal/context_switch.o
+START GROUP
+LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a
+LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg.a
+LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc.a
+END GROUP
+                0x00002000                        _Min_Stack_Size = 0x2000
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000       0x40
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0x40 hal/startup.o
+                0x08000000                VectorTable
+                0x08000040                        . = ALIGN (0x4)
+
+.text           0x08000040     0x185c
+                0x08000040                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x08000040       0x5c hal/context_switch.o
+                0x08000040                StartFirstTask
+                0x08000066                PendSV_Handler
+ .text          0x0800009c       0x30 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                0x0800009c                __aeabi_uldivmod
+ .text          0x080000cc        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x080000cc                __aeabi_idiv0
+                0x080000cc                __aeabi_ldiv0
+ *(.text*)
+ .text.Default_Handler
+                0x080000d0        0x8 hal/startup.o
+                0x080000d0                Default_Handler
+ .text.Reset_Handler
+                0x080000d8       0x5c hal/startup.o
+                0x080000d8                Reset_Handler
+ .text.hal_systick_init
+                0x08000134       0x50 hal/cpu_port.o
+                0x08000134                hal_systick_init
+ .text.SysTick_Handler
+                0x08000184       0x34 hal/cpu_port.o
+                0x08000184                SysTick_Handler
+ .text.leds_init
+                0x080001b8       0x2c hal/drivers.o
+                0x080001b8                leds_init
+ .text.led_green_toggle
+                0x080001e4       0x1c hal/drivers.o
+                0x080001e4                led_green_toggle
+ .text.led_orange_toggle
+                0x08000200       0x1c hal/drivers.o
+                0x08000200                led_orange_toggle
+ .text.hal_uart_init
+                0x0800021c       0x64 hal/drivers_uart.o
+                0x0800021c                hal_uart_init
+ .text.hal_uart_send_char
+                0x08000280       0x1a hal/drivers_uart.o
+                0x08000280                hal_uart_send_char
+ .text.hal_uart_send_string
+                0x0800029a       0x16 hal/drivers_uart.o
+                0x0800029a                hal_uart_send_string
+ .text.semihosting_call
+                0x080002b0       0x1c hal/semihosting.o
+ .text.semihosting_putc
+                0x080002cc       0x1c hal/semihosting.o
+                0x080002cc                semihosting_putc
+ .text.semihosting_puts
+                0x080002e8       0x18 hal/semihosting.o
+                0x080002e8                semihosting_puts
+ .text.rtos_add_to_ready
+                0x08000300       0x78 kernel/scheduler.o
+                0x08000300                rtos_add_to_ready
+ .text.rtos_remove_from_ready
+                0x08000378       0x9c kernel/scheduler.o
+                0x08000378                rtos_remove_from_ready
+ .text.rtos_yield
+                0x08000414       0x1c kernel/scheduler.o
+                0x08000414                rtos_yield
+ .text.rtos_schedule
+                0x08000430       0xb4 kernel/scheduler.o
+                0x08000430                rtos_schedule
+ .text.rtos_init_stack
+                0x080004e4       0x4a kernel/tasks.o
+ *fill*         0x0800052e        0x2 
+ .text.rtos_task_create
+                0x08000530       0x9c kernel/tasks.o
+                0x08000530                rtos_task_create
+ .text.rtos_start
+                0x080005cc       0x30 kernel/tasks.o
+                0x080005cc                rtos_start
+ .text.rtos_delay
+                0x080005fc       0x58 kernel/tasks.o
+                0x080005fc                rtos_delay
+ .text.rtos_now
+                0x08000654       0x18 kernel/time.o
+                0x08000654                rtos_now
+ .text.rtos_process_timers
+                0x0800066c       0x90 kernel/time.o
+                0x0800066c                rtos_process_timers
+ .text.rtos_check_delays
+                0x080006fc       0xd8 kernel/time.o
+                0x080006fc                rtos_check_delays
+ .text.rtos_mutex_init
+                0x080007d4       0x1e kernel/sync.o
+                0x080007d4                rtos_mutex_init
+ *fill*         0x080007f2        0x2 
+ .text.rtos_mutex_lock
+                0x080007f4       0x84 kernel/sync.o
+                0x080007f4                rtos_mutex_lock
+ .text.rtos_mutex_unlock
+                0x08000878      0x100 kernel/sync.o
+                0x08000878                rtos_mutex_unlock
+ .text.rtos_semaphore_init
+                0x08000978       0x1c kernel/sync.o
+                0x08000978                rtos_semaphore_init
+ .text.rtos_semaphore_wait
+                0x08000994       0x9c kernel/sync.o
+                0x08000994                rtos_semaphore_wait
+ .text.rtos_semaphore_signal
+                0x08000a30       0xb0 kernel/sync.o
+                0x08000a30                rtos_semaphore_signal
+ .text.rtos_queue_init
+                0x08000ae0       0x50 kernel/sync.o
+                0x08000ae0                rtos_queue_init
+ .text.rtos_queue_receive
+                0x08000b30       0x66 kernel/sync.o
+                0x08000b30                rtos_queue_receive
+ .text.idle_task
+                0x08000b96        0x8 app/main.o
+                0x08000b96                idle_task
+ .text.uart_log
+                0x08000b9e       0x22 app/main.o
+                0x08000b9e                uart_log
+ .text.task_1   0x08000bc0      0x188 app/main.o
+                0x08000bc0                task_1
+ .text.task_2   0x08000d48      0x188 app/main.o
+                0x08000d48                task_2
+ .text.task_3   0x08000ed0      0x188 app/main.o
+                0x08000ed0                task_3
+ .text.main     0x08001058      0x168 app/main.o
+                0x08001058                main
+ .text.__udivmoddi4
+                0x080011c0      0x2f8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x080011c0                __udivmoddi4
+ *(.rodata)
+ .rodata        0x080014b8      0x3e1 app/main.o
+ *(.rodata*)
+                0x0800189c                        . = ALIGN (0x4)
+ *fill*         0x08001899        0x3 
+                0x0800189c                        _etext = .
+                0x080018a4                        _sidata = LOADADDR (.data)
+
+.glue_7         0x0800189c        0x0
+ .glue_7        0x0800189c        0x0 linker stubs
+
+.glue_7t        0x0800189c        0x0
+ .glue_7t       0x0800189c        0x0 linker stubs
+
+.vfp11_veneer   0x0800189c        0x0
+ .vfp11_veneer  0x0800189c        0x0 linker stubs
+
+.v4_bx          0x0800189c        0x0
+ .v4_bx         0x0800189c        0x0 linker stubs
+
+.iplt           0x0800189c        0x0
+ .iplt          0x0800189c        0x0 hal/startup.o
+
+.rel.dyn        0x0800189c        0x0
+ .rel.iplt      0x0800189c        0x0 hal/startup.o
+
+.ARM.exidx.text.__udivmoddi4
+                0x0800189c        0x8
+ .ARM.exidx.text.__udivmoddi4
+                0x0800189c        0x8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+
+.data           0x20000000        0x0 load address 0x080018a4
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+
+.igot.plt       0x20000000        0x0 load address 0x080018a4
+ .igot.plt      0x20000000        0x0 hal/startup.o
+
+.bss            0x20000000     0x3354 load address 0x080018a4
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sbss = .
+ *(.bss)
+ *(.bss*)
+ .bss.systick_debug_count
+                0x20000000        0x4 hal/cpu_port.o
+                0x20000000                systick_debug_count
+ .bss.ready_queues
+                0x20000004       0x10 kernel/scheduler.o
+                0x20000004                ready_queues
+ .bss.ready_prio_bitmap
+                0x20000014        0x4 kernel/scheduler.o
+                0x20000014                ready_prio_bitmap
+ .bss.current_task
+                0x20000018        0x4 kernel/scheduler.o
+                0x20000018                current_task
+ .bss.next_task
+                0x2000001c        0x4 kernel/scheduler.o
+                0x2000001c                next_task
+ .bss.tasks     0x20000020       0xc0 kernel/tasks.o
+                0x20000020                tasks
+ .bss.task_count
+                0x200000e0        0x1 kernel/tasks.o
+                0x200000e0                task_count
+ *fill*         0x200000e1        0x7 
+ .bss.g_tick_count
+                0x200000e8        0x8 kernel/time.o
+                0x200000e8                g_tick_count
+ .bss.timers    0x200000f0       0x40 kernel/time.o
+ .bss.timer_count
+                0x20000130        0x1 kernel/time.o
+ *fill*         0x20000131        0x3 
+ .bss.stack_t1  0x20000134     0x1000 app/main.o
+                0x20000134                stack_t1
+ .bss.stack_t2  0x20001134     0x1000 app/main.o
+                0x20001134                stack_t2
+ .bss.stack_t3  0x20002134     0x1000 app/main.o
+                0x20002134                stack_t3
+ .bss.shared_mutex
+                0x20003134        0x8 app/main.o
+                0x20003134                shared_mutex
+ .bss.idle_stack
+                0x2000313c      0x200 app/main.o
+                0x2000313c                idle_stack
+ .bss.queue_buffer
+                0x2000333c        0x8 app/main.o
+                0x2000333c                queue_buffer
+ .bss.message_queue
+                0x20003344       0x10 app/main.o
+                0x20003344                message_queue
+ *(COMMON)
+                0x20003354                        . = ALIGN (0x4)
+                0x20003354                        _ebss = .
+
+._user_stack    0x20003354     0x2004 load address 0x080018a4
+                0x20003358                        . = ALIGN (0x8)
+ *fill*         0x20003354        0x4 
+                0x20003358                        _sstack = .
+                0x20005358                        . = (. + _Min_Stack_Size)
+ *fill*         0x20003358     0x2000 
+                0x20005358                        . = ALIGN (0x8)
+                0x20005358                        _estack_check = .
+OUTPUT(rtos.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000     0x1ae1
+ .debug_info    0x00000000      0x149 hal/startup.o
+ .debug_info    0x00000149       0xd2 hal/cpu_port.o
+ .debug_info    0x0000021b      0x155 hal/drivers.o
+ .debug_info    0x00000370      0x10d hal/drivers_uart.o
+ .debug_info    0x0000047d      0x116 hal/semihosting.o
+ .debug_info    0x00000593      0x2dc kernel/scheduler.o
+ .debug_info    0x0000086f      0x2eb kernel/tasks.o
+ .debug_info    0x00000b5a      0x30b kernel/time.o
+ .debug_info    0x00000e65      0x530 kernel/sync.o
+ .debug_info    0x00001395      0x726 app/main.o
+ .debug_info    0x00001abb       0x26 hal/context_switch.o
+
+.debug_abbrev   0x00000000      0xbdc
+ .debug_abbrev  0x00000000       0xf5 hal/startup.o
+ .debug_abbrev  0x000000f5       0x9a hal/cpu_port.o
+ .debug_abbrev  0x0000018f       0x54 hal/drivers.o
+ .debug_abbrev  0x000001e3       0xaf hal/drivers_uart.o
+ .debug_abbrev  0x00000292       0xac hal/semihosting.o
+ .debug_abbrev  0x0000033e      0x166 kernel/scheduler.o
+ .debug_abbrev  0x000004a4      0x1be kernel/tasks.o
+ .debug_abbrev  0x00000662      0x19f kernel/time.o
+ .debug_abbrev  0x00000801      0x1e1 kernel/sync.o
+ .debug_abbrev  0x000009e2      0x1e6 app/main.o
+ .debug_abbrev  0x00000bc8       0x14 hal/context_switch.o
+
+.debug_aranges  0x00000000      0x2a8
+ .debug_aranges
+                0x00000000       0x28 hal/startup.o
+ .debug_aranges
+                0x00000028       0x28 hal/cpu_port.o
+ .debug_aranges
+                0x00000050       0x80 hal/drivers.o
+ .debug_aranges
+                0x000000d0       0x30 hal/drivers_uart.o
+ .debug_aranges
+                0x00000100       0x30 hal/semihosting.o
+ .debug_aranges
+                0x00000130       0x38 kernel/scheduler.o
+ .debug_aranges
+                0x00000168       0x38 kernel/tasks.o
+ .debug_aranges
+                0x000001a0       0x38 kernel/time.o
+ .debug_aranges
+                0x000001d8       0x60 kernel/sync.o
+ .debug_aranges
+                0x00000238       0x50 app/main.o
+ .debug_aranges
+                0x00000288       0x20 hal/context_switch.o
+
+.debug_rnglists
+                0x00000000      0x1c1
+ .debug_rnglists
+                0x00000000       0x19 hal/startup.o
+ .debug_rnglists
+                0x00000019       0x19 hal/cpu_port.o
+ .debug_rnglists
+                0x00000032       0x5b hal/drivers.o
+ .debug_rnglists
+                0x0000008d       0x1f hal/drivers_uart.o
+ .debug_rnglists
+                0x000000ac       0x1f hal/semihosting.o
+ .debug_rnglists
+                0x000000cb       0x27 kernel/scheduler.o
+ .debug_rnglists
+                0x000000f2       0x26 kernel/tasks.o
+ .debug_rnglists
+                0x00000118       0x27 kernel/time.o
+ .debug_rnglists
+                0x0000013f       0x47 kernel/sync.o
+ .debug_rnglists
+                0x00000186       0x3b app/main.o
+
+.debug_line     0x00000000     0x169c
+ .debug_line    0x00000000      0x153 hal/startup.o
+ .debug_line    0x00000153      0x162 hal/cpu_port.o
+ .debug_line    0x000002b5      0x262 hal/drivers.o
+ .debug_line    0x00000517      0x190 hal/drivers_uart.o
+ .debug_line    0x000006a7       0x80 hal/semihosting.o
+ .debug_line    0x00000727      0x27b kernel/scheduler.o
+ .debug_line    0x000009a2      0x232 kernel/tasks.o
+ .debug_line    0x00000bd4      0x225 kernel/time.o
+ .debug_line    0x00000df9      0x3e8 kernel/sync.o
+ .debug_line    0x000011e1      0x458 app/main.o
+ .debug_line    0x00001639       0x63 hal/context_switch.o
+
+.debug_str      0x00000000      0x81b
+ .debug_str     0x00000000      0x81b hal/startup.o
+                                0x1be (size before relaxing)
+ .debug_str     0x0000081b      0x1a5 hal/cpu_port.o
+ .debug_str     0x0000081b      0x1ef hal/drivers.o
+ .debug_str     0x0000081b      0x19d hal/drivers_uart.o
+ .debug_str     0x0000081b      0x176 hal/semihosting.o
+ .debug_str     0x0000081b      0x29e kernel/scheduler.o
+ .debug_str     0x0000081b      0x2e1 kernel/tasks.o
+ .debug_str     0x0000081b      0x2d7 kernel/time.o
+ .debug_str     0x0000081b      0x3f3 kernel/sync.o
+ .debug_str     0x0000081b      0x47c app/main.o
+ .debug_str     0x0000081b       0x3c hal/context_switch.o
+
+.comment        0x00000000       0x46
+ .comment       0x00000000       0x46 hal/startup.o
+                                 0x47 (size before relaxing)
+ .comment       0x00000046       0x47 hal/cpu_port.o
+ .comment       0x00000046       0x47 hal/drivers.o
+ .comment       0x00000046       0x47 hal/drivers_uart.o
+ .comment       0x00000046       0x47 hal/semihosting.o
+ .comment       0x00000046       0x47 kernel/scheduler.o
+ .comment       0x00000046       0x47 kernel/tasks.o
+ .comment       0x00000046       0x47 kernel/time.o
+ .comment       0x00000046       0x47 kernel/sync.o
+ .comment       0x00000046       0x47 app/main.o
+
+.ARM.attributes
+                0x00000000       0x2c
+ .ARM.attributes
+                0x00000000       0x2e hal/startup.o
+ .ARM.attributes
+                0x0000002e       0x2e hal/cpu_port.o
+ .ARM.attributes
+                0x0000005c       0x2e hal/drivers.o
+ .ARM.attributes
+                0x0000008a       0x2e hal/drivers_uart.o
+ .ARM.attributes
+                0x000000b8       0x2e hal/semihosting.o
+ .ARM.attributes
+                0x000000e6       0x2e kernel/scheduler.o
+ .ARM.attributes
+                0x00000114       0x2e kernel/tasks.o
+ .ARM.attributes
+                0x00000142       0x2e kernel/time.o
+ .ARM.attributes
+                0x00000170       0x2e kernel/sync.o
+ .ARM.attributes
+                0x0000019e       0x2e app/main.o
+ .ARM.attributes
+                0x000001cc       0x21 hal/context_switch.o
+ .ARM.attributes
+                0x000001ed       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x0000020b       0x2e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000239       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000      0x7d0
+ .debug_frame   0x00000000       0x48 hal/startup.o
+ .debug_frame   0x00000048       0x4c hal/cpu_port.o
+ .debug_frame   0x00000094      0x1b0 hal/drivers.o
+ .debug_frame   0x00000244       0x78 hal/drivers_uart.o
+ .debug_frame   0x000002bc       0x80 hal/semihosting.o
+ .debug_frame   0x0000033c       0xa8 kernel/scheduler.o
+ .debug_frame   0x000003e4       0x9c kernel/tasks.o
+ .debug_frame   0x00000480       0xa4 kernel/time.o
+ .debug_frame   0x00000524      0x15c kernel/sync.o
+ .debug_frame   0x00000680       0xf0 app/main.o
+ .debug_frame   0x00000770       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000079c       0x34 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_udivmoddi4.o)
+
+.debug_line_str
+                0x00000000       0xd2
+ .debug_line_str
+                0x00000000       0xd2 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                                 0xc6 (size before relaxing)
+ .debug_line_str
+                0x000000d2       0xca C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m/nofp\libgcc.a(_dvmd_tls.o)
